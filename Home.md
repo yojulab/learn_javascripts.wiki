@@ -5,7 +5,7 @@
 - [Versions](https://www.w3schools.com/js/js_versions.asp)
 - ![Versions](https://adrianmejia.com/images/history-javascript-evolution-es6.png)
 
-### 맛보기 (in html file)
+### 맛보기(both front and back)
 ```
 <script>
 let box;
