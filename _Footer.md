@@ -1,0 +1,1 @@
+- lecture : [youtube - 정말 쉽게하는 데이터 크롤링 Part 1.](https://youtu.be/CeYYb5aVHhA)
